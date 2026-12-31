@@ -14,7 +14,7 @@
 
 - [專案章程](docs/project/project-charter.md)
 - [專案計畫](docs/project/project-plan.md)
-- [全系統功能盤點](docs/analysis/system-use-case-overview.md)
+- [全系統高階功能模型 v0.4](docs/analysis/system-use-case-overview.md)
 - [領域總覽（候選）](docs/analysis/domain-overview.md)
 - [市場觀察高階功能分類（暫定）](docs/analysis/market-observation/use-cases.md)
 - [已確認的初步責任邊界決策](decisions/0001-domain-boundaries.md)
@@ -23,6 +23,8 @@
 
 - 自主研究：完整自主。系統可自行探索研究方向、提出假設、生成候選策略、規劃及執行實驗；研究成果仍須通過獨立驗證與部署授權。
 - 資金配置：有限授權自主。系統可在使用者設定的總資金預算與風險限制內，自動分配策略資金，不得自行提高總預算或放寬風險上限。
+
+- 全局一致性：各功能依共同業務規則與權限協作；不額外設置中央管理者大功能，具體協作架構未定。
 
 ## 已確認的初始條件
 
@@ -39,6 +41,6 @@ GitHub Repository 是本專案正式文件與版本紀錄中心。新增或修�
 
 ## 專案狀態
 
-目前進度：**整體產品功能盤點**
+目前進度：**11 項高階功能初步確認（v0.4）**
 
-下一個工作：逐步檢視全系統功能清單的完整性、重複性及粒度。
+下一個工作：逐步討論功能的領域歸屬與責任邊界。
