@@ -8,14 +8,14 @@
 
 建立一套具備市場資訊管理、自主量化研究與驗證、受約束的自主資金配置、自動化交易及系統營運監控能力的個人量化交易平台。
 
-市場觀察、策略、交易及系統監控是目前提出的候選領域，尚未定案。最終領域劃分將由功能盤點與業務流程分析推導。
+市場觀察、策略、交易及系統監控已確認為四大領域（Domain Map v1.0）；F11 人機互動與控制為跨領域功能。領域間詳細互動與技術架構尚未定案。
 
 ## 專案文件
 
 - [專案章程](docs/project/project-charter.md)
 - [專案計畫](docs/project/project-plan.md)
-- [全系統高階功能模型 v0.4](docs/analysis/system-use-case-overview.md)
-- [領域總覽（候選）](docs/analysis/domain-overview.md)
+- [全系統高階功能模型 v0.5](docs/analysis/system-use-case-overview.md)
+- [領域地圖 v1.0](docs/analysis/domain-overview.md)
 - [市場觀察高階功能分類（暫定）](docs/analysis/market-observation/use-cases.md)
 - [已確認的初步責任邊界決策](decisions/0001-domain-boundaries.md)
 
@@ -41,6 +41,6 @@ GitHub Repository 是本專案正式文件與版本紀錄中心。新增或修�
 
 ## 專案狀態
 
-目前進度：**11 項高階功能初步確認（v0.4）**
+目前進度：**四大領域與 11 項大功能歸屬已確認（Domain Map v1.0）**
 
-下一個工作：逐步討論功能的領域歸屬與責任邊界。
+下一個工作：討論四大領域間的高階責任邊界與互動關係。
