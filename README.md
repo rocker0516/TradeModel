@@ -16,6 +16,7 @@
 - [專案計畫](docs/project/project-plan.md)
 - [全系統高階功能模型 v0.5](docs/analysis/system-use-case-overview.md)
 - [領域地圖 v1.0](docs/analysis/domain-overview.md)
+- [全系統概念物件模型 v0.2](docs/analysis/domain-overview.md#11-全系統概念物件模型-v02初步認可)
 - [市場觀察高階功能分類（暫定）](docs/analysis/market-observation/use-cases.md)
 - [已確認的初步責任邊界決策](decisions/0001-domain-boundaries.md)
 
@@ -41,6 +42,6 @@ GitHub Repository 是本專案正式文件與版本紀錄中心。新增或修�
 
 ## 專案狀態
 
-目前進度：**四大領域與 11 項大功能歸屬已確認（Domain Map v1.0）**
+目前進度：**四大領域、11 項大功能、五個高階使用情境已確認；全系統概念模型 v0.2 初步認可。**
 
-下一個工作：討論四大領域間的高階責任邊界與互動關係。
+下一個工作：逐步檢視各領域的核心物件關係及責任，維持整體 OOA 視角。
